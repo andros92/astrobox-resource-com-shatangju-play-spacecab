@@ -1,0 +1,85 @@
+{
+  "item": {
+    "id": "com.shatangju.play.spacecab",
+    "restype": "quick_app",
+    "name": "太空出租车",
+    "description": "在低重力的太空城开出租，最难的一脚是刹车。看准乘客招手的位置，提前松开推进，借惯性滑过去，再反向轻划减速。停在乘客身旁才能接到人，冲过头可就压到乘客了！\n\n上半屏按住升空，下半屏滑动只调方向。正式关落地前记得放下支架。沿途找 F 补油，拨动橙色开关打开闸门，最后接上出城的乘客，从顶部飞往下一站。共 11 站，看看你能把这趟夜班开多远。\n\n改编自 Vampirics 与 filmote 的 Space Cab，许可说明见最后一张图。\n\n游戏免费。首次游玩请从外部链接下载同名安卓同步器。保持小米运动健康在后台连接手环，断开其他管理工具的设备连接。打开腕上游戏和同步器，允许通信权限，未弹窗时点「申请权限」，再点「解锁游戏」。解锁后可离线游玩。预览为模拟器截图。",
+    "preview": [
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png",
+      "media/5.png",
+      "media/6.png",
+      "media/7.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "太空出租车 安卓同步器下载",
+      "url": "https://box.shatangju.wang/synchronizers/play-spacecab/0a1dc2118342aee14a1dacce124dcd306c403c240d62695a6a8f5c6937c8b1cc.apk",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-RedmiWatch5-eSIM-6-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmrw5xring": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-RedmiWatch5-eSIM-6-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmrw6": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-RedmiWatch5-eSIM-6-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-手环9Pro-10Pro-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb9": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-手环9-10-11-1.0.1.rpk",
+      "versionCode": 2
+    },
+    "xmb9p": {
+      "version": "1.0.1",
+      "file_name": "downloads/太空出租车-手环9Pro-10Pro-1.0.1.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
